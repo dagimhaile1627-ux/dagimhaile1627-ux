@@ -93,98 +93,7 @@ results.
 
 ---
 
-# 📊 Impact
 
-<div align="center">
-
-| Achievement                   |        Result |
-| ----------------------------- | ------------: |
-| 💰 Cost Reduction             | **1.7M+ ETB** |
-| 📈 Completion Improvement     |       **57%** |
-| 💵 Budget Efficiency          |       **35%** |
-| 🚚 Vendor Lead-Time Reduction |       **22%** |
-| ⚡ System Uptime Improvement   |       **30%** |
-| 🔄 Operational Efficiency     |       **62%** |
-| 🚨 Emergency Readiness        |      **100%** |
-| 🎯 Data Accuracy              |       **95%** |
-| 🌍 Remote Locations           |        **13** |
-| 👥 Employees Enabled          |       **31+** |
-| 🤝 Stakeholders Aligned       |        **19** |
-| 👨‍💼 Cross-Functional Team   | **40 people** |
-
-</div>
-
----
-
-# 💼 Professional Experience
-
-## 🏥 Ethiopian Health Insurance Service
-
-**Intern | Jul 2025 – Aug 2025**
-
-* Cut costs by **1.7M+ ETB** through a Lean transformation initiative
-* Increased completion rate by **57%** by optimizing Agile workflows
-* Improved budget efficiency by **35%** while managing **30+ projects**
-* Reduced vendor lead times by **22%** through data-driven vendor evaluation
-
----
-
-## 📡 South Radio and Television Agency
-
-**Intern | Jul 2025 – Aug 2025**
-
-* Achieved **95.5% on-time delivery** using Agile methodology and KPI tracking
-* Increased system uptime by **30%** through Lean principles and preventive maintenance
-* Exceeded performance targets by **22%** through Agile performance tracking
-* Increased operational efficiency by **62%** through Lean process optimization
-
----
-
-## 🏥 Hawassa University Comprehensive Specialized Hospital
-
-**Intern | Dec 2025 – Sep 2026**
-
-* Achieved **100% readiness** through emergency response drills
-* Reduced costs by **15.7%** through effective Waterfall project management
-* Reduced downtime by **60+ minutes** through Lean troubleshooting
-* Improved data accuracy by **95%** through digital monitoring systems
-
----
-
-## 💻 Ridger
-
-**Software Engineering Intern — Edge Browser Performance Team | Feb 2026 – Aug 2026**
-
-* Reduced training costs by **500K ETB/quarter** through Lean principles and digital transformation
-* Saved **$200K/month** through Agile-driven mobile app development
-* Improved retention by **90%** through e-learning and continuous learning programs
-* Managed **$29M in annual contracts** through vendor and contract management
-
----
-
-## 🌍 Expaai
-
-**2023 – Present**
-
-* Deployed software across **13 remote locations**, enabling **31+ employees**
-* Delivered **7 SDLC phases within 30 days**
-* Aligned **19 key stakeholders**
-* Used Agile rollout, change management, structured communication, and 24-hour progress reporting
-
----
-
-## 🏭 Moha Soft Drinks Industry S.C. — Hawassa
-
-**Nov 2025 – Jul 2026**
-
-* Managed **50 PMO teams**
-* Optimized staffing, budgets, training, and change initiatives through PMO governance
-* Delivered service transformation **57% faster and under budget**
-* Allocated **300K ETB across 1,500 projects**
-* Led a **40-person cross-functional team across 15 departments**
-* Implemented standardized processes through Agile project management
-
----
 
 # 🎓 Education
 
@@ -192,12 +101,7 @@ results.
 
 **Infolink University College**
 
-**GPA: 3.86 / 4.0**
 
-### Academic Achievement
-
-Ranked in the **top 3.2% of approximately 960,000 candidates** in the
-national university entrance examination.
 
 ---
 
@@ -238,9 +142,7 @@ initiatives.
 Earned a **Mastercard Ethiopia Innovation Certificate** for innovation and
 technology-related achievement.
 
-### 🥇 Biology / Research
 
-Earned **Gold Medals in Biology / Research competitions**.
 
 ### 🤝 Community Leadership
 
